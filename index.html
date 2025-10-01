@@ -1,0 +1,40 @@
+<!--Trabalho avaliativo aula 5 Augusto Lima e Laura Albernaz-->
+<html>
+    <head>
+        <title>Calculadora de Idade</title>
+            <meta charset="UTF-8">
+            <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="botoes_cab">
+                <button id="btn-claro">Claro</button>
+                <button id="btn-escuro">Escuro</button>
+            </div>
+        </header>
+        <div class="entradados">
+            <h1>Calculadora de Idade</h1>
+
+            <form action="#" method="get">
+                <p>
+                <label for="Nome">Nome</label>
+                <input type="text" id="Nome" placeholder="Digite seu nome">
+                </p><p> 
+                <label for="Data">DataNasc:</label>
+                <input type="Date" id="DataNasc" class="digite" placeholder="Data de nascimento">
+                </p><p>
+                <input type="button" value="Calcular idade" onclick=calculos()>
+                </p>
+            </form>
+        </div>
+        <section id="saida"><br>
+            <p>Aqui ficará sua idade</p>
+        </section>
+
+        <script src="script.js"></script>
+            <div id="autores">
+                <p>Autor:Augusto Lima</p>
+                <p>Co-autor:Laura Albernaz</p>
+            </div>  
+    </body>
+</html>

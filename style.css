@@ -1,0 +1,41 @@
+.entradados{
+    margin-top: 50px;
+}
+.entradados, #saida{
+    text-align: center;
+}
+.digite{
+    width: 150px
+}
+.botoes_cab button:hover {
+  transform: scale(1.05);
+}
+/* Modo escuro */
+body.dark-mode {
+  background: #121212;
+  color: #ffffff;
+}
+body.dark-mode header {
+  background: #1f1f1f;
+}
+body.dark-mode .slider-container {
+  background: #1f1f1f;
+  color: #ffffff;
+}
+body.dark-mode .pacotes {
+  background: #1f1f1f;
+  color: #ffffff;
+}
+body.dark-mode .pacote {
+  background: #2a2a2a;
+  color: #ffffff;
+}
+body.dark-mode footer {
+  background: #1f1f1f;
+  color: #ffffff;
+}
+
+#autores {
+    text-align: center;
+    margin-top: 20%;
+}
